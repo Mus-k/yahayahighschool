@@ -176,7 +176,7 @@ export default function StudentsListPage() {
       return `
         <tr style="border-bottom: 1px solid #e2e8f0; font-size: 11px;">
           <td style="padding: 10px; font-weight: bold; color: #1e293b;">${name}</td>
-          <td style="padding: 10px; font-family: monospace; font-weight: bold; color: #10b981;">${idStr}</td>
+          <td style="padding: 10px; font-family: monospace; font-weight: bold; color: #048ED6;">${idStr}</td>
           <td style="padding: 10px;">${program} (${section})</td>
           <td style="padding: 10px;">${guardian} / ${phone}</td>
           <td style="padding: 10px; text-transform: uppercase; font-weight: bold;">${status}</td>
@@ -191,7 +191,7 @@ export default function StudentsListPage() {
         <title>Student Roster - YAHAYASCOOL</title>
         <style>
           body { font-family: sans-serif; color: #334155; margin: 0; padding: 20px; }
-          .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #10b981; padding-bottom: 15px; margin-bottom: 20px; }
+          .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #048ED6; padding-bottom: 15px; margin-bottom: 20px; }
           table { width: 100%; border-collapse: collapse; text-align: left; }
           th { padding: 10px; background-color: #f8fafc; border-bottom: 2px solid #e2e8f0; font-size: 10px; text-transform: uppercase; }
         </style>
@@ -392,7 +392,7 @@ export default function StudentsListPage() {
           const html = `
             <html>
             <body style="display:flex; justify-content:center; align-items:center; height:100vh; font-family:sans-serif; margin:0;">
-              <div style="border: 2px solid #10b981; border-radius: 15px; width: 320px; height: 480px; padding: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
+              <div style="border: 2px solid #048ED6; border-radius: 15px; width: 320px; height: 480px; padding: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
                 <div>
                   <h2 style="color: #065f46; margin: 0; font-size: 18px;">YAHAYASCOOL</h2>
                   <span style="font-size: 10px; color: #6b7280; text-transform: uppercase; font-weight: bold;">Student Scholar ID</span>
@@ -402,7 +402,7 @@ export default function StudentsListPage() {
                     ${name[0]}
                   </div>
                   <h3 style="margin: 15px 0 5px 0; color: #1f2937;">${name}</h3>
-                  <span style="font-family: monospace; font-weight: bold; color: #10b981; font-size: 14px;">${idStr}</span>
+                  <span style="font-family: monospace; font-weight: bold; color: #048ED6; font-size: 14px;">${idStr}</span>
                 </div>
                 <div>
                   <span style="font-size: 11px; color: #4b5563; font-weight: bold;">Program: ${record.program?.title || 'Islamic & Standard Curriculum'}</span>

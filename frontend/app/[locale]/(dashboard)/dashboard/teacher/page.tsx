@@ -834,7 +834,7 @@ export default function TeacherDashboardPage() {
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {offerings.map((o) => {
-                  const sectionColor = o.academicSection?.color ?? '#6366f1';
+                  const sectionColor = o.academicSection?.color ?? '#048ED6';
                   return (
                     <div
                       key={o.id}

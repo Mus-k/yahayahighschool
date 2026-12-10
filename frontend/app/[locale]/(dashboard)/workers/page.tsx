@@ -360,9 +360,9 @@ export default function WorkersListPage() {
         <title>Support Personnel Roster - YAHAYASCOOL</title>
         <style>
           body { font-family: 'Inter', sans-serif; color: #334155; margin: 0; padding: 20px; }
-          .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #a855f7; padding-bottom: 15px; margin-bottom: 20px; }
+          .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #048ED6; padding-bottom: 15px; margin-bottom: 20px; }
           .logo-container { display: flex; align-items: center; gap: 15px; }
-          .logo-circle { width: 50px; height: 50px; background-color: #a855f7; color: white; font-weight: 955; font-size: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+          .logo-circle { width: 50px; height: 50px; background-color: #048ED6; color: white; font-weight: 955; font-size: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
           .logo-text h1 { margin: 0; font-size: 22px; font-weight: 900; color: #0f172a; }
           .logo-text p { margin: 2px 0 0 0; font-size: 11px; color: #64748b; }
           table { width: 100%; border-collapse: collapse; text-align: left; }

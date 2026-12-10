@@ -93,7 +93,7 @@ function openPrintTranscript(
         </td>
         <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;font-size:8pt;color:#475569">${course.gradeLevel ?? ''}</td>
         <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:700">${course.creditHours}</td>
-        <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:800;color:#4338ca">${course.finalScore !== null ? `${course.finalScore}%` : '\u2014'}</td>
+        <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:800;color:#037ab8">${course.finalScore !== null ? `${course.finalScore}%` : '\u2014'}</td>
         <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center">
           <span style="display:inline-block;padding:1px 6px;border-radius:99px;font-size:7.5pt;font-weight:700;${gHtml(course.letterGrade, course.isPassing)}">${course.letterGrade}</span>
         </td>
@@ -107,7 +107,7 @@ function openPrintTranscript(
     return `<div style="margin-top:14px;page-break-inside:avoid">
       <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:7px 12px;display:flex;justify-content:space-between;align-items:center">
         <span style="font-size:9pt;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#1e293b">${block.sectionName}</span>
-        <span style="font-size:7.5pt;color:#64748b">${block.courses.length} course${block.courses.length !== 1 ? 's' : ''} &nbsp;|&nbsp; Credits: <strong>${block.creditsAttempted}</strong> &nbsp;|&nbsp; GPA: <strong style="color:#4338ca">${block.sectionGPA.toFixed(2)}</strong></span>
+        <span style="font-size:7.5pt;color:#64748b">${block.courses.length} course${block.courses.length !== 1 ? 's' : ''} &nbsp;|&nbsp; Credits: <strong>${block.creditsAttempted}</strong> &nbsp;|&nbsp; GPA: <strong style="color:#037ab8">${block.sectionGPA.toFixed(2)}</strong></span>
       </div>
       <table style="width:100%;border-collapse:collapse;font-size:8.5pt;margin-top:2px;border:1px solid #e2e8f0;border-top:none">
         <thead><tr style="background:#f1f5f9">
@@ -116,7 +116,7 @@ function openPrintTranscript(
         <tbody>${rowsHtml}</tbody>
       </table>
       <div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:none;padding:5px 12px;font-size:7.5pt;color:#475569">
-        Section GPA: <strong style="color:#4338ca">${block.sectionGPA.toFixed(2)}</strong> &nbsp;|&nbsp;
+        Section GPA: <strong style="color:#037ab8">${block.sectionGPA.toFixed(2)}</strong> &nbsp;|&nbsp;
         Credits Earned: <strong>${block.creditsEarned}/${block.creditsAttempted}</strong> &nbsp;|&nbsp;
         <span style="color:#059669">Passed: ${block.passCount}</span>
         ${block.failCount > 0 ? ` &nbsp;|&nbsp; <span style="color:#e11d48">Failed: ${block.failCount}</span>` : ''}
@@ -144,7 +144,7 @@ function openPrintTranscript(
   }
 
   const kpis = [
-    { l: 'Cumulative GPA', v: transcriptData.summary.cgpa.toFixed(2), c: '#4338ca', big: true },
+    { l: 'Cumulative GPA', v: transcriptData.summary.cgpa.toFixed(2), c: '#037ab8', big: true },
     { l: 'Credits Earned', v: `${transcriptData.summary.creditsEarned} / ${transcriptData.summary.creditsAttempted}`, c: '#059669', big: false },
     { l: 'Courses Passed', v: `${transcriptData.summary.passedCourses}`, c: '#059669', big: false },
     { l: 'Courses Failed', v: `${transcriptData.summary.failedCourses}`, c: transcriptData.summary.failedCourses > 0 ? '#e11d48' : '#64748b', big: false },
@@ -176,11 +176,11 @@ body{font-family:system-ui,sans-serif;font-size:9.5pt;color:#0f172a;background:#
     </div>
     <div style="flex:1">
       <div style="font-size:16pt;font-weight:900;text-transform:uppercase;color:#0f172a">${schoolName}</div>
-      <div style="margin-top:6px;font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#4338ca">Official Academic Transcript of Record</div>
+      <div style="margin-top:6px;font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#037ab8">Official Academic Transcript of Record</div>
     </div>
     <div style="text-align:right;flex-shrink:0">
       <div style="font-size:7.5pt;font-weight:700;color:#94a3b8;text-transform:uppercase">Transcript Ref.</div>
-      <div style="font-family:monospace;font-size:8pt;font-weight:700;color:#4338ca;margin-top:2px">${transcriptData.summary.verificationHash.slice(0,12).toUpperCase()}</div>
+      <div style="font-family:monospace;font-size:8pt;font-weight:700;color:#037ab8;margin-top:2px">${transcriptData.summary.verificationHash.slice(0,12).toUpperCase()}</div>
       <div style="font-size:7.5pt;color:#64748b;margin-top:4px">${today}</div>
     </div>
   </div>
@@ -224,7 +224,7 @@ body{font-family:system-ui,sans-serif;font-size:9.5pt;color:#0f172a;background:#
                   </td>
                   <td style="padding:3px 0;vertical-align:top">
                     <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">Student ID</div>
-                    <div style="font-weight:700;color:#4338ca;font-family:monospace;font-size:9pt">${student.schoolId || 'N/A'}</div>
+                    <div style="font-weight:700;color:#037ab8;font-family:monospace;font-size:9pt">${student.schoolId || 'N/A'}</div>
                   </td>
                 </tr>
                 <tr>
@@ -234,7 +234,7 @@ body{font-family:system-ui,sans-serif;font-size:9.5pt;color:#0f172a;background:#
                   </td>
                   <td style="padding:3px 0;vertical-align:top">
                     <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">Cumulative GPA</div>
-                    <div style="font-weight:900;color:#4338ca;font-size:11pt">${transcriptData.summary.cgpa.toFixed(2)}</div>
+                    <div style="font-weight:900;color:#037ab8;font-size:11pt">${transcriptData.summary.cgpa.toFixed(2)}</div>
                   </td>
                 </tr>
               </table>

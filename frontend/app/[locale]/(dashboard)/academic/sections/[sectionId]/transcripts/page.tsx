@@ -453,7 +453,7 @@ export default function TranscriptsPage() {
           </td>
           <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;font-size:8pt;color:#475569">${course.gradeLevel ?? ''}</td>
           <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:700">${course.creditHours}</td>
-          <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:800;color:#4338ca">${course.finalScore !== null ? `${course.finalScore}%` : '—'}</td>
+          <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:800;color:#037ab8">${course.finalScore !== null ? `${course.finalScore}%` : '—'}</td>
           <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center">
             <span style="display:inline-block;padding:1px 6px;border-radius:99px;font-size:7.5pt;font-weight:700;${gradeColour(course.letterGrade, course.isPassing)}">${course.letterGrade}</span>
           </td>
@@ -472,7 +472,7 @@ export default function TranscriptsPage() {
           <span style="font-size:7.5pt;color:#64748b">
             ${block.courses.length} course${block.courses.length !== 1 ? 's' : ''} &nbsp;|&nbsp;
             Credits: <strong>${block.creditsAttempted}</strong> &nbsp;|&nbsp;
-            GPA: <strong style="color:#4338ca">${block.sectionGPA.toFixed(2)}</strong>
+            GPA: <strong style="color:#037ab8">${block.sectionGPA.toFixed(2)}</strong>
           </span>
         </div>
         <table style="width:100%;border-collapse:collapse;font-size:8.5pt;margin-top:2px;border:1px solid #e2e8f0;border-top:none">
@@ -481,7 +481,7 @@ export default function TranscriptsPage() {
               <th style="padding:5px 8px;text-align:left;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#475569">Subject</th>
               <th style="padding:5px 8px;text-align:left;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#475569">Level</th>
               <th style="padding:5px 8px;text-align:center;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#475569">Cr</th>
-              <th style="padding:5px 8px;text-align:center;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#4338ca">Score</th>
+              <th style="padding:5px 8px;text-align:center;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#037ab8">Score</th>
               <th style="padding:5px 8px;text-align:center;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#475569">Grade</th>
               <th style="padding:5px 8px;text-align:center;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#475569">GP</th>
               <th style="padding:5px 8px;text-align:center;font-weight:700;font-size:7pt;text-transform:uppercase;letter-spacing:0.06em;border-bottom:1px solid #cbd5e1;color:#475569">Status</th>
@@ -491,7 +491,7 @@ export default function TranscriptsPage() {
           <tbody>${rowsHtml}</tbody>
         </table>
         <div style="background:#f8fafc;border:1px solid #e2e8f0;border-top:none;padding:5px 12px;font-size:7.5pt;color:#475569;display:flex;gap:16px">
-          <span>Section GPA: <strong style="color:#4338ca">${block.sectionGPA.toFixed(2)}</strong></span>
+          <span>Section GPA: <strong style="color:#037ab8">${block.sectionGPA.toFixed(2)}</strong></span>
           <span>Credits Earned: <strong>${block.creditsEarned}/${block.creditsAttempted}</strong></span>
           <span style="color:#059669">Passed: ${block.passCount}</span>
           ${block.failCount > 0 ? `<span style="color:#e11d48">Failed: ${block.failCount}</span>` : ''}
@@ -525,7 +525,7 @@ export default function TranscriptsPage() {
 
     // ── KPI summary ───────────────────────────────────────────────────────────
     const kpis = [
-      { label: 'Cumulative GPA',  value: transcriptData.summary.cgpa.toFixed(2),      color: '#4338ca', big: true },
+      { label: 'Cumulative GPA',  value: transcriptData.summary.cgpa.toFixed(2),      color: '#037ab8', big: true },
       { label: 'Credits Earned',  value: `${transcriptData.summary.creditsEarned} / ${transcriptData.summary.creditsAttempted}`, color: '#059669', big: false },
       { label: 'Courses Passed',  value: `${transcriptData.summary.passedCourses}`,   color: '#059669', big: false },
       { label: 'Courses Failed',  value: `${transcriptData.summary.failedCourses}`,   color: transcriptData.summary.failedCourses > 0 ? '#e11d48' : '#64748b', big: false },
@@ -564,7 +564,7 @@ export default function TranscriptsPage() {
     <div style="width:72px;height:72px;flex-shrink:0;border:1.5px solid #e2e8f0;border-radius:6px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#f8fafc">
       ${logoUrl
         ? `<img src="${logoUrl}" alt="School Logo" style="width:100%;height:100%;object-fit:contain"/>`
-        : `<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`
+        : `<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#048ED6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`
       }
     </div>
 
@@ -573,7 +573,7 @@ export default function TranscriptsPage() {
       <div style="font-size:16pt;font-weight:900;text-transform:uppercase;letter-spacing:-0.01em;color:#0f172a">${schoolName}</div>
       ${schoolAddr   ? `<div style="font-size:8pt;color:#64748b;margin-top:2px">${schoolAddr}</div>` : ''}
       ${schoolAccred ? `<div style="font-size:7.5pt;color:#94a3b8;font-style:italic;margin-top:1px">${schoolAccred}</div>` : ''}
-      <div style="margin-top:6px;font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#4338ca">
+      <div style="margin-top:6px;font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#037ab8">
         Official Academic Transcript of Record
       </div>
     </div>
@@ -581,7 +581,7 @@ export default function TranscriptsPage() {
     <!-- Ref / Date -->
     <div style="text-align:right;flex-shrink:0">
       <div style="font-size:7.5pt;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:0.06em">Transcript Ref.</div>
-      <div style="font-family:monospace;font-size:8pt;font-weight:700;color:#4338ca;margin-top:2px">${transcriptData.summary.verificationHash.slice(0,12).toUpperCase()}</div>
+      <div style="font-family:monospace;font-size:8pt;font-weight:700;color:#037ab8;margin-top:2px">${transcriptData.summary.verificationHash.slice(0,12).toUpperCase()}</div>
       <div style="font-size:7.5pt;color:#64748b;margin-top:4px">${today}</div>
     </div>
   </div>
@@ -657,7 +657,7 @@ export default function TranscriptsPage() {
                   </td>
                   <td style="padding:3px 0;vertical-align:top">
                     <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">Student ID</div>
-                    <div style="font-weight:700;color:#4338ca;font-family:monospace;font-size:9pt">${selectedStudent.schoolId || selectedStudent.admissionNumber || 'N/A'}</div>
+                    <div style="font-weight:700;color:#037ab8;font-family:monospace;font-size:9pt">${selectedStudent.schoolId || selectedStudent.admissionNumber || 'N/A'}</div>
                   </td>
                 </tr>
                 <tr>
@@ -667,7 +667,7 @@ export default function TranscriptsPage() {
                   </td>
                   <td style="padding:3px 0;vertical-align:top">
                     <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">Cumulative GPA</div>
-                    <div style="font-weight:900;color:#4338ca;font-size:11pt">${transcriptData.summary.cgpa.toFixed(2)}</div>
+                    <div style="font-weight:900;color:#037ab8;font-size:11pt">${transcriptData.summary.cgpa.toFixed(2)}</div>
                   </td>
                 </tr>
                 <tr>

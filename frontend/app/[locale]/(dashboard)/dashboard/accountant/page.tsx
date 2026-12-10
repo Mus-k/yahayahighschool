@@ -552,7 +552,7 @@ export default function AccountantDashboardPage() {
             data={cashflowChartData}
             type="bar"
             dataKeys={[
-              { key: 'inflow', label: `${t('Inflow')} (${activeCurrencySymbol})`, color: '#10b981' },
+              { key: 'inflow', label: `${t('Inflow')} (${activeCurrencySymbol})`, color: 'var(--primary)' },
               { key: 'outflow', label: `${t('Outflow')} (${activeCurrencySymbol})`, color: '#f43f5e' }
             ]}
             isLoading={isLoading}

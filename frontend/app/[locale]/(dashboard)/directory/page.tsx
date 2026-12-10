@@ -269,7 +269,7 @@ export default function PeopleDirectoryPage() {
         <title>${activeTab.toUpperCase()} Directory - YAHAYASCOOL</title>
         <style>
           body { font-family: sans-serif; color: #334155; margin: 0; padding: 20px; }
-          .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #10b981; padding-bottom: 15px; margin-bottom: 20px; }
+          .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #048ED6; padding-bottom: 15px; margin-bottom: 20px; }
           table { width: 100%; border-collapse: collapse; text-align: left; }
           th { padding: 10px; background-color: #f8fafc; border-bottom: 2px solid #e2e8f0; font-size: 10px; text-transform: uppercase; }
         </style>

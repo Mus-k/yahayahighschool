@@ -197,7 +197,7 @@ export default function QmsTeacherDashboard() {
                 {offering.academicSection && (
                   <div
                     className="inline-flex px-2.5 py-0.5 rounded-md text-xs font-bold text-white mb-3"
-                    style={{ backgroundColor: offering.academicSection.color || '#059669' }}
+                    style={{ backgroundColor: offering.academicSection.color || '#048ED6' }}
                   >
                     {offering.academicSection.name}
                   </div>

@@ -34,8 +34,8 @@ export default async function AdmissionsPage({ params }: AdmissionsPageProps) {
   return (
     <main className="min-h-screen bg-white">
       {/* Hero Header */}
-      <section className="bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-950 text-white py-20 sm:py-28 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:24px_24px]" />
+      <section className="bg-brand-gradient text-white py-20 sm:py-28 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]" />
         <div className="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 text-center">
           <span className="inline-block px-4 py-1.5 rounded-full bg-emerald-800/80 border border-emerald-700 text-amber-300 text-xs sm:text-sm font-semibold mb-6">
             Join the 2026/2027 Academic Session

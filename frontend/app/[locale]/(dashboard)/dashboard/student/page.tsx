@@ -424,7 +424,7 @@ export default function StudentDashboardPage() {
             `<tr>
               <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0"><div style="font-weight:700">${c.subjectName}</div><div style="font-size:7pt;color:#64748b;font-family:monospace">${c.subjectCode}</div></td>
               <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:700">${c.creditHours}</td>
-              <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:800;color:#4338ca">${c.finalScore}%</td>
+              <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:800;color:#037ab8">${c.finalScore}%</td>
               <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center"><span style="padding:1px 6px;border-radius:99px;font-size:7.5pt;font-weight:700;${gh(c.letterGrade,c.isPassing)}">${c.letterGrade}</span></td>
               <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:700">${c.gpaPoints.toFixed(1)}</td>
               <td style="padding:5px 8px;border-bottom:1px solid #e2e8f0;font-size:7.5pt;color:#64748b">${[c.academicTerm,c.academicYear].filter(Boolean).join(' · ')}</td>
@@ -437,13 +437,13 @@ export default function StudentDashboardPage() {
 <body><div style="padding:4px 0">
 <div style="display:flex;align-items:flex-start;gap:16px;padding-bottom:12px;border-bottom:2.5px solid #0f172a;margin-bottom:14px">
   <div style="width:72px;height:72px;flex-shrink:0;border:1.5px solid #e2e8f0;border-radius:6px;overflow:hidden"><img src="${logoUrl}" style="width:100%;height:100%;object-fit:contain"/></div>
-  <div style="flex:1"><div style="font-size:15pt;font-weight:900;text-transform:uppercase">Yahaya International Islamic and English High School</div><div style="margin-top:6px;font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#4338ca">Official Academic Transcript · ${TRANSCRIPT_MODES.find(m=>m.id===trxMode)?.label ?? trxMode}</div></div>
-  <div style="text-align:right;flex-shrink:0"><div style="font-size:7.5pt;font-weight:700;color:#94a3b8;text-transform:uppercase">Ref.</div><div style="font-family:monospace;font-size:8pt;font-weight:700;color:#4338ca;margin-top:2px">${transcriptData.summary.verificationHash.slice(0,12).toUpperCase()}</div><div style="font-size:7.5pt;color:#64748b;margin-top:4px">${today}</div></div>
+  <div style="flex:1"><div style="font-size:15pt;font-weight:900;text-transform:uppercase">Yahaya International Islamic and English High School</div><div style="margin-top:6px;font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:#037ab8">Official Academic Transcript · ${TRANSCRIPT_MODES.find(m=>m.id===trxMode)?.label ?? trxMode}</div></div>
+  <div style="text-align:right;flex-shrink:0"><div style="font-size:7.5pt;font-weight:700;color:#94a3b8;text-transform:uppercase">Ref.</div><div style="font-family:monospace;font-size:8pt;font-weight:700;color:#037ab8;margin-top:2px">${transcriptData.summary.verificationHash.slice(0,12).toUpperCase()}</div><div style="font-size:7.5pt;color:#64748b;margin-top:4px">${today}</div></div>
 </div>
 <table style="width:100%;border:1px solid #e2e8f0;margin-bottom:14px"><tbody style="background:#fafafa">
   <tr>
     <td style="padding:6px 10px;width:33%;border-right:1px solid #e2e8f0"><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8;margin-bottom:2px">Full Name</div><div style="font-size:9pt;font-weight:700">${sName}</div></td>
-    <td style="padding:6px 10px;width:33%;border-right:1px solid #e2e8f0"><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8;margin-bottom:2px">Student ID</div><div style="font-size:9pt;font-weight:700;font-family:monospace;color:#4338ca">${student.schoolId}</div></td>
+    <td style="padding:6px 10px;width:33%;border-right:1px solid #e2e8f0"><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8;margin-bottom:2px">Student ID</div><div style="font-size:9pt;font-weight:700;font-family:monospace;color:#037ab8">${student.schoolId}</div></td>
     <td style="padding:6px 10px;width:33%"><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8;margin-bottom:2px">Admission No.</div><div style="font-size:9pt;font-weight:700;font-family:monospace">${student.admissionNumber ?? 'N/A'}</div></td>
   </tr>
 </tbody></table>
@@ -451,7 +451,7 @@ ${blocksHtml}
 <div style="margin-top:18px;padding-top:12px;border-top:2.5px solid #0f172a">
   <div style="font-size:10pt;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:10px">&#9654; Overall Academic Summary</div>
   <table style="width:100%;border-collapse:separate;margin-bottom:10px"><tbody><tr style="vertical-align:top">
-    ${[['Cumulative GPA',transcriptData.summary.cgpa.toFixed(2),'#4338ca'],['Credits Earned',`${transcriptData.summary.creditsEarned}/${transcriptData.summary.creditsAttempted}`,'#059669'],['Courses Passed',`${transcriptData.summary.passedCourses}`,'#059669'],['Courses Failed',`${transcriptData.summary.failedCourses}`,transcriptData.summary.failedCourses>0?'#e11d48':'#64748b']].map(([l,v,c])=>`<td style="padding:0;width:25%"><div style="border:1px solid #e2e8f0;border-radius:4px;padding:10px 12px;margin:0 4px"><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">${l}</div><div style="font-size:14pt;font-weight:900;color:${c};margin-top:4px">${v}</div></div></td>`).join('')}
+    ${[['Cumulative GPA',transcriptData.summary.cgpa.toFixed(2),'#037ab8'],['Credits Earned',`${transcriptData.summary.creditsEarned}/${transcriptData.summary.creditsAttempted}`,'#059669'],['Courses Passed',`${transcriptData.summary.passedCourses}`,'#059669'],['Courses Failed',`${transcriptData.summary.failedCourses}`,transcriptData.summary.failedCourses>0?'#e11d48':'#64748b']].map(([l,v,c])=>`<td style="padding:0;width:25%"><div style="border:1px solid #e2e8f0;border-radius:4px;padding:10px 12px;margin:0 4px"><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">${l}</div><div style="font-size:14pt;font-weight:900;color:${c};margin-top:4px">${v}</div></div></td>`).join('')}
   </tr></tbody></table>
   <div style="display:flex;gap:12px;margin-bottom:12px">
     <div style="flex:2;border:1px solid #e2e8f0;border-radius:4px;padding:10px 12px">
@@ -463,7 +463,7 @@ ${blocksHtml}
       <div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8;margin-bottom:8px">Digital Verification — Scan QR</div>
       <div style="display:flex;align-items:center;gap:12px">
         <img src="https://api.qrserver.com/v1/create-qr-code/?size=90x90&data=${qrData}" width="90" height="90" style="border:1px solid #e2e8f0;border-radius:6px;padding:4px"/>
-        <div><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">Student</div><div style="font-weight:800;font-size:9pt">${sName}</div><div style="font-family:monospace;color:#4338ca;font-weight:700">${student.schoolId}</div><div style="margin-top:6px;padding:3px 6px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:4px;font-size:7pt;color:#166534">✓ Cryptographically sealed</div></div>
+        <div><div style="font-size:6.5pt;font-weight:700;text-transform:uppercase;color:#94a3b8">Student</div><div style="font-weight:800;font-size:9pt">${sName}</div><div style="font-family:monospace;color:#037ab8;font-weight:700">${student.schoolId}</div><div style="margin-top:6px;padding:3px 6px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:4px;font-size:7pt;color:#166534">✓ Cryptographically sealed</div></div>
       </div>
     </div>
   </div>
@@ -825,7 +825,7 @@ ${blocksHtml}
                 {enrollments.map((enr) => {
                   const o = enr.courseOffering;
                   if (!o) return null;
-                  const sectionColor = o.academicSection?.color ?? '#6366f1';
+                  const sectionColor = o.academicSection?.color ?? '#048ED6';
                   const teacherName = o.teacher?.displayName || (o.teacher?.firstName ?? 'Faculty');
                   return (
                     <div key={enr.id} onClick={() => loadWorkspace(o)}
@@ -925,10 +925,10 @@ ${blocksHtml}
 
           {/* Course info banner */}
           <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-sm">
-            <div className="h-1.5" style={{ backgroundColor: selectedOffering.academicSection?.color ?? '#6366f1' }} />
+            <div className="h-1.5" style={{ backgroundColor: selectedOffering.academicSection?.color ?? '#048ED6' }} />
             <div className="px-6 py-4 flex items-center gap-4">
               <div className="w-12 h-12 rounded-xl flex items-center justify-center text-white font-black text-lg flex-shrink-0"
-                style={{ backgroundColor: selectedOffering.academicSection?.color ?? '#6366f1' }}>
+                style={{ backgroundColor: selectedOffering.academicSection?.color ?? '#048ED6' }}>
                 {selectedOffering.subject?.code?.slice(0, 2) ?? 'CO'}
               </div>
               <div className="flex-1 min-w-0">

@@ -226,7 +226,7 @@ export default function SuperAdminDashboardPage() {
             subtitle={t('Student distribution across sections')}
             data={enrollmentChartData}
             type="bar"
-            dataKeys={[{ key: 'count', label: t('Students'), color: 'hsl(var(--primary))' }]}
+            dataKeys={[{ key: 'count', label: t('Students'), color: 'var(--primary)' }]}
             isLoading={isLoading}
             className="lg:col-span-2"
           />
@@ -237,7 +237,7 @@ export default function SuperAdminDashboardPage() {
             subtitle={t('Active student/faculty breakdown')}
             data={deptChartData}
             type="pie"
-            dataKeys={[{ key: 'value', label: t('Members'), color: 'hsl(var(--primary))' }]}
+            dataKeys={[{ key: 'value', label: t('Members'), color: 'var(--primary)' }]}
             isLoading={isLoading}
           />
         )}
@@ -250,7 +250,7 @@ export default function SuperAdminDashboardPage() {
             subtitle={t('Platform-wide attendance verification rate')}
             data={attendanceTrendData}
             type="area"
-            dataKeys={[{ key: 'rate', label: t('Attendance %'), color: '#10b981' }]}
+            dataKeys={[{ key: 'rate', label: t('Attendance %'), color: 'var(--primary)' }]}
             isLoading={isLoading}
           />
         </div>

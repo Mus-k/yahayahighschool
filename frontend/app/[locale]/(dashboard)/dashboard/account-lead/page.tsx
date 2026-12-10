@@ -412,7 +412,7 @@ export default function AccountLeadDashboardPage() {
             data={budgetChartData}
             type="bar"
             dataKeys={[
-              { key: 'budget', label: `${t('Allocated Limit')} (${selectedCurrency})`, color: 'hsl(var(--primary))' },
+              { key: 'budget', label: `${t('Allocated Limit')} (${selectedCurrency})`, color: 'var(--primary)' },
               { key: 'actual', label: `${t('Actual Spent')} (${selectedCurrency})`, color: '#f59e0b' }
             ]}
             isLoading={isLoading}

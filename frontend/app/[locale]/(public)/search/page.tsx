@@ -71,8 +71,8 @@ export default function SearchPage({ params }: SearchPageProps) {
   return (
     <main className="min-h-screen bg-gray-50/70 pb-24">
       {/* Search Header Banner */}
-      <section className="bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-950 text-white py-20 sm:py-28 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:24px_24px]" />
+      <section className="bg-brand-gradient text-white py-20 sm:py-28 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]" />
         <div className="max-w-4xl mx-auto px-4 sm:px-8 relative z-10 text-center">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-6">
             Search Campus Portal

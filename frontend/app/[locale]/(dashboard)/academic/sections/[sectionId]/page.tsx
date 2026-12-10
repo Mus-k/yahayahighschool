@@ -271,7 +271,7 @@ export default function SectionDashboardPage() {
     return map;
   }, [offerings]);
 
-  const sectionColor = section?.color ?? '#6366f1';
+  const sectionColor = section?.color ?? '#048ED6';
   const sectionIcon = SECTION_ICONS[section?.sectionType ?? ''] ?? '📚';
 
   if (sectionLoading || isLoading) {

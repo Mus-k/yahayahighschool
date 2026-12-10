@@ -115,10 +115,21 @@
   --color-brand-gold-light: var(--brand-gold-light);
   --color-brand-gold-dark: var(--brand-gold-dark);
 
-  /* Primary Action Colors (mapped to frontend primary brand blue) */
-  --color-emerald-500: #1ba0e8;
-  --color-emerald-600: #048ED6;
-  --color-emerald-700: #037ab8;
+  /* Brand blue everywhere (Dec 2026): the old emerald theme and the teal, cyan, sky, blue,
+     indigo, violet and purple accents all use the logo blue, so the dashboard matches
+     the public website. The scale itself is --brand-blue-* in :root. */
+  --color-emerald-50: var(--brand-blue-50); --color-emerald-100: var(--brand-blue-100); --color-emerald-200: var(--brand-blue-200); --color-emerald-300: var(--brand-blue-300); --color-emerald-400: var(--brand-blue-400); --color-emerald-500: var(--brand-blue-500); --color-emerald-600: var(--brand-blue-600); --color-emerald-700: var(--brand-blue-700); --color-emerald-800: var(--brand-blue-800); --color-emerald-900: var(--brand-blue-900); --color-emerald-950: var(--brand-blue-950);
+  --color-teal-50: var(--brand-blue-50); --color-teal-100: var(--brand-blue-100); --color-teal-200: var(--brand-blue-200); --color-teal-300: var(--brand-blue-300); --color-teal-400: var(--brand-blue-400); --color-teal-500: var(--brand-blue-500); --color-teal-600: var(--brand-blue-600); --color-teal-700: var(--brand-blue-700); --color-teal-800: var(--brand-blue-800); --color-teal-900: var(--brand-blue-900); --color-teal-950: var(--brand-blue-950);
+  --color-cyan-50: var(--brand-blue-50); --color-cyan-100: var(--brand-blue-100); --color-cyan-200: var(--brand-blue-200); --color-cyan-300: var(--brand-blue-300); --color-cyan-400: var(--brand-blue-400); --color-cyan-500: var(--brand-blue-500); --color-cyan-600: var(--brand-blue-600); --color-cyan-700: var(--brand-blue-700); --color-cyan-800: var(--brand-blue-800); --color-cyan-900: var(--brand-blue-900); --color-cyan-950: var(--brand-blue-950);
+  --color-sky-50: var(--brand-blue-50); --color-sky-100: var(--brand-blue-100); --color-sky-200: var(--brand-blue-200); --color-sky-300: var(--brand-blue-300); --color-sky-400: var(--brand-blue-400); --color-sky-500: var(--brand-blue-500); --color-sky-600: var(--brand-blue-600); --color-sky-700: var(--brand-blue-700); --color-sky-800: var(--brand-blue-800); --color-sky-900: var(--brand-blue-900); --color-sky-950: var(--brand-blue-950);
+  --color-blue-50: var(--brand-blue-50); --color-blue-100: var(--brand-blue-100); --color-blue-200: var(--brand-blue-200); --color-blue-300: var(--brand-blue-300); --color-blue-400: var(--brand-blue-400); --color-blue-500: var(--brand-blue-500); --color-blue-600: var(--brand-blue-600); --color-blue-700: var(--brand-blue-700); --color-blue-800: var(--brand-blue-800); --color-blue-900: var(--brand-blue-900); --color-blue-950: var(--brand-blue-950);
+  --color-indigo-50: var(--brand-blue-50); --color-indigo-100: var(--brand-blue-100); --color-indigo-200: var(--brand-blue-200); --color-indigo-300: var(--brand-blue-300); --color-indigo-400: var(--brand-blue-400); --color-indigo-500: var(--brand-blue-500); --color-indigo-600: var(--brand-blue-600); --color-indigo-700: var(--brand-blue-700); --color-indigo-800: var(--brand-blue-800); --color-indigo-900: var(--brand-blue-900); --color-indigo-950: var(--brand-blue-950);
+  --color-violet-50: var(--brand-blue-50); --color-violet-100: var(--brand-blue-100); --color-violet-200: var(--brand-blue-200); --color-violet-300: var(--brand-blue-300); --color-violet-400: var(--brand-blue-400); --color-violet-500: var(--brand-blue-500); --color-violet-600: var(--brand-blue-600); --color-violet-700: var(--brand-blue-700); --color-violet-800: var(--brand-blue-800); --color-violet-900: var(--brand-blue-900); --color-violet-950: var(--brand-blue-950);
+  --color-purple-50: var(--brand-blue-50); --color-purple-100: var(--brand-blue-100); --color-purple-200: var(--brand-blue-200); --color-purple-300: var(--brand-blue-300); --color-purple-400: var(--brand-blue-400); --color-purple-500: var(--brand-blue-500); --color-purple-600: var(--brand-blue-600); --color-purple-700: var(--brand-blue-700); --color-purple-800: var(--brand-blue-800); --color-purple-900: var(--brand-blue-900); --color-purple-950: var(--brand-blue-950);
+  /* Dark slate surfaces become the brand navy (the dark end of .bg-brand-gradient). */
+  --color-slate-800: oklch(0.29 0.05 252);
+  --color-slate-900: oklch(0.225 0.058 254);
+  --color-slate-950: oklch(0.165 0.048 254);
 
   /* Sidebar */
   --color-sidebar: var(--sidebar);
@@ -167,7 +178,7 @@
   --breakpoint-xs: 481px;
 
   /* Shadows */
-  --shadow-glow-green: 0 0 20px oklch(0.53 0.145 163 / 0.3);
+  --shadow-glow-green: 0 0 20px oklch(0.62 0.147 242 / 0.3);
   --shadow-glow-gold: 0 0 20px oklch(0.79 0.15 85 / 0.3);
 }
 
@@ -183,21 +194,34 @@
   --brand-gold-light: oklch(0.86 0.12 85);
   --brand-gold-dark: oklch(0.62 0.15 85);
 
+  /* ── Brand blue scale (logo blue #048ED6 at 600) ───────── */
+  --brand-blue-50: oklch(0.977 0.014 240);
+  --brand-blue-100: oklch(0.951 0.028 240);
+  --brand-blue-200: oklch(0.901 0.058 238);
+  --brand-blue-300: oklch(0.828 0.1 238);
+  --brand-blue-400: oklch(0.746 0.135 240);
+  --brand-blue-500: #1ba0e8;
+  --brand-blue-600: #048ED6;
+  --brand-blue-700: #037ab8;
+  --brand-blue-800: oklch(0.46 0.11 244);
+  --brand-blue-900: oklch(0.38 0.09 248);
+  --brand-blue-950: #0b2545;
+
   /* ── Base Surfaces ─────────────────────────────────────── */
-  --background: oklch(0.982 0.004 160);
+  --background: oklch(0.982 0.004 240);
   --foreground: oklch(0.165 0.016 240);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.165 0.016 240);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.165 0.016 240);
 
-  /* ── Primary — Emerald Green ──────────────────────────── */
+  /* ── Primary — logo blue ───────────────────────────────── */
   --primary: #048ED6;
   --primary-foreground: oklch(0.99 0 0);
 
   /* ── Secondary ─────────────────────────────────────────── */
-  --secondary: oklch(0.942 0.018 163);
-  --secondary-foreground: oklch(0.33 0.09 163);
+  --secondary: oklch(0.942 0.018 242);
+  --secondary-foreground: oklch(0.33 0.09 242);
 
   /* ── Muted ──────────────────────────────────────────────── */
   --muted: oklch(0.955 0.006 240);
@@ -211,29 +235,29 @@
   --destructive: oklch(0.577 0.245 27.325);
 
   /* ── UI Elements ───────────────────────────────────────── */
-  --border: oklch(0.885 0.012 163);
-  --input: oklch(0.915 0.009 163);
-  --ring: oklch(0.53 0.145 163);
+  --border: oklch(0.885 0.012 242);
+  --input: oklch(0.915 0.009 242);
+  --ring: oklch(0.62 0.147 242);
 
-  /* ── Charts (Emerald-Gold palette) ─────────────────────── */
-  --chart-1: oklch(0.53 0.145 163);
+  /* ── Charts (blue + gold palette) ──────────────────────── */
+  --chart-1: #048ED6;
   --chart-2: oklch(0.76 0.16 85);
-  --chart-3: oklch(0.67 0.13 163);
+  --chart-3: oklch(0.828 0.1 238);
   --chart-4: oklch(0.62 0.15 85);
-  --chart-5: oklch(0.38 0.15 163);
+  --chart-5: #0b2545;
 
   /* ── Border Radius ──────────────────────────────────────── */
   --radius: 0.625rem;
 
   /* ── Sidebar ─────────────────────────────────────────────── */
-  --sidebar: oklch(0.972 0.007 163);
+  --sidebar: oklch(0.972 0.007 242);
   --sidebar-foreground: oklch(0.22 0.02 240);
   --sidebar-primary: #048ED6;
   --sidebar-primary-foreground: oklch(0.99 0 0);
-  --sidebar-accent: oklch(0.92 0.022 163);
-  --sidebar-accent-foreground: oklch(0.33 0.09 163);
-  --sidebar-border: oklch(0.878 0.014 163);
-  --sidebar-ring: oklch(0.53 0.145 163);
+  --sidebar-accent: oklch(0.92 0.022 242);
+  --sidebar-accent-foreground: oklch(0.33 0.09 242);
+  --sidebar-border: oklch(0.878 0.014 242);
+  --sidebar-ring: oklch(0.62 0.147 242);
 }
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -253,8 +277,8 @@
   --primary-foreground: oklch(0.09 0.01 240);
 
   /* ── Secondary ─────────────────────────────────────────── */
-  --secondary: oklch(0.218 0.025 163);
-  --secondary-foreground: oklch(0.84 0.055 163);
+  --secondary: oklch(0.218 0.025 242);
+  --secondary-foreground: oklch(0.84 0.055 242);
 
   /* ── Muted ──────────────────────────────────────────────── */
   --muted: oklch(0.218 0.01 240);
@@ -270,24 +294,24 @@
   /* ── UI Elements ───────────────────────────────────────── */
   --border: oklch(0.275 0.016 240);
   --input: oklch(0.248 0.016 240);
-  --ring: oklch(0.64 0.145 163);
+  --ring: oklch(0.674 0.149 240);
 
   /* ── Charts ─────────────────────────────────────────────── */
-  --chart-1: oklch(0.64 0.145 163);
+  --chart-1: #1ba0e8;
   --chart-2: oklch(0.78 0.155 85);
-  --chart-3: oklch(0.74 0.13 163);
+  --chart-3: oklch(0.828 0.1 238);
   --chart-4: oklch(0.62 0.15 85);
-  --chart-5: oklch(0.52 0.145 163);
+  --chart-5: oklch(0.46 0.11 244);
 
   /* ── Sidebar ─────────────────────────────────────────────── */
   --sidebar: oklch(0.148 0.015 240);
   --sidebar-foreground: oklch(0.905 0.006 240);
-  --sidebar-primary: oklch(0.64 0.145 163);
+  --sidebar-primary: oklch(0.674 0.149 240);
   --sidebar-primary-foreground: oklch(0.09 0.01 240);
-  --sidebar-accent: oklch(0.198 0.022 163);
-  --sidebar-accent-foreground: oklch(0.74 0.085 163);
+  --sidebar-accent: oklch(0.198 0.022 242);
+  --sidebar-accent-foreground: oklch(0.74 0.085 242);
   --sidebar-border: oklch(0.248 0.016 240);
-  --sidebar-ring: oklch(0.64 0.145 163);
+  --sidebar-ring: oklch(0.674 0.149 240);
 }
 
 /* ─────────────────────────────────────────────────────────────────────────────
@@ -444,8 +468,8 @@ body::-webkit-scrollbar-thumb {
   .bg-brand-gradient-subtle {
     background: linear-gradient(
       135deg,
-      oklch(0.982 0.004 160) 0%,
-      oklch(0.955 0.018 163) 100%
+      oklch(0.982 0.004 240) 0%,
+      oklch(0.955 0.018 242) 100%
     );
   }
 
@@ -472,20 +496,20 @@ body::-webkit-scrollbar-thumb {
     font-weight: 700;
     letter-spacing: 0.1em;
     color: var(--brand-green);
-    background: oklch(0.53 0.145 163 / 0.08);
+    background: oklch(0.62 0.147 242 / 0.08);
     padding: 0.2rem 0.6rem;
     border-radius: 0.25rem;
-    border: 1px solid oklch(0.53 0.145 163 / 0.2);
+    border: 1px solid oklch(0.62 0.147 242 / 0.2);
   }
 
   /* ── Stat Card Glow ────────────────────────────────────── */
   .stat-card-glow {
-    box-shadow: 0 4px 24px oklch(0.53 0.145 163 / 0.12);
+    box-shadow: 0 4px 24px oklch(0.62 0.147 242 / 0.12);
     transition: box-shadow 0.2s ease;
   }
 
   .stat-card-glow:hover {
-    box-shadow: 0 8px 32px oklch(0.53 0.145 163 / 0.22);
+    box-shadow: 0 8px 32px oklch(0.62 0.147 242 / 0.22);
   }
 
   /* ── Islamic Geometric Decoration ─────────────────────── */
@@ -528,13 +552,13 @@ body::-webkit-scrollbar-thumb {
 
   /* ── Active Nav Item ───────────────────────────────────── */
   .nav-item-active {
-    background: oklch(0.53 0.145 163 / 0.12);
+    background: oklch(0.62 0.147 242 / 0.12);
     color: var(--primary);
     font-weight: 500;
   }
 
   .dark .nav-item-active {
-    background: oklch(0.64 0.145 163 / 0.15);
+    background: oklch(0.674 0.149 240 / 0.15);
     color: var(--primary);
   }
 }

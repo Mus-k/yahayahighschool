@@ -74,8 +74,8 @@ export default function OnlineRegistrationPage() {
   return (
     <main className="min-h-screen bg-gray-50/70 pb-24">
       {/* Hero Header */}
-      <section className="bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-950 text-white py-20 sm:py-28 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:24px_24px]" />
+      <section className="bg-brand-gradient text-white py-20 sm:py-28 relative overflow-hidden">
+        <div className="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px]" />
         <div className="max-w-4xl mx-auto px-4 sm:px-8 relative z-10 text-center">
           <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-500/30 text-amber-300 text-xs sm:text-sm font-bold mb-6">
             <Sparkles className="w-4 h-4 text-amber-400" />
@@ -103,7 +103,7 @@ export default function OnlineRegistrationPage() {
               <div
                 className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold transition-colors ${
                   step === s.id
-                    ? 'bg-emerald-900 text-white shadow-md'
+                    ? 'bg-primary text-white shadow-md'
                     : step > s.id
                     ? 'bg-emerald-500 text-white'
                     : 'bg-gray-100 text-gray-400'
@@ -265,7 +265,7 @@ export default function OnlineRegistrationPage() {
               <div className="pt-6 flex justify-end">
                 <button
                   type="submit"
-                  className="px-8 py-3.5 rounded-xl font-bold text-white bg-emerald-900 hover:bg-emerald-800 shadow-md transition-all flex items-center gap-2"
+                  className="px-8 py-3.5 rounded-xl font-bold text-white bg-primary hover:bg-emerald-700 shadow-md transition-all flex items-center gap-2"
                 >
                   <span>Continue to Parent Info</span>
                   <ArrowRight className="w-4 h-4 rtl:rotate-180" />
@@ -350,7 +350,7 @@ export default function OnlineRegistrationPage() {
                 </button>
                 <button
                   type="submit"
-                  className="px-8 py-3.5 rounded-xl font-bold text-white bg-emerald-900 hover:bg-emerald-800 shadow-md transition-all flex items-center gap-2"
+                  className="px-8 py-3.5 rounded-xl font-bold text-white bg-primary hover:bg-emerald-700 shadow-md transition-all flex items-center gap-2"
                 >
                   <span>Continue to Track Selection</span>
                   <ArrowRight className="w-4 h-4 rtl:rotate-180" />
@@ -451,7 +451,7 @@ export default function OnlineRegistrationPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="px-8 py-4 rounded-xl font-bold text-white bg-emerald-900 hover:bg-emerald-800 shadow-xl transition-all flex items-center gap-2 disabled:opacity-50"
+                  className="px-8 py-4 rounded-xl font-bold text-white bg-primary hover:bg-emerald-700 shadow-xl transition-all flex items-center gap-2 disabled:opacity-50"
                 >
                   <span>{loading ? 'Submitting Application...' : 'Submit Online Application'}</span>
                   <Send className="w-4 h-4" />
@@ -486,7 +486,7 @@ export default function OnlineRegistrationPage() {
               <div className="pt-6 flex flex-wrap items-center justify-center gap-4">
                 <Link
                   href="/"
-                  className="px-6 py-3 rounded-xl font-bold text-sm bg-emerald-900 text-white hover:bg-emerald-800 shadow-md transition-colors"
+                  className="px-6 py-3 rounded-xl font-bold text-sm bg-primary text-white hover:bg-emerald-700 shadow-md transition-colors"
                 >
                   Return to Homepage
                 </Link>

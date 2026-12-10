@@ -138,8 +138,8 @@ export default function DriverDashboardPage() {
             data={tripChartData}
             type="bar"
             dataKeys={[
-              { key: 'passengers', label: 'Student Passengers', color: 'hsl(var(--primary))' },
-              { key: 'trips', label: 'Total Trips Logged', color: '#10b981' }
+              { key: 'passengers', label: 'Student Passengers', color: 'var(--primary)' },
+              { key: 'trips', label: 'Total Trips Logged', color: 'var(--primary)' }
             ]}
             isLoading={isLoading}
             className="lg:col-span-2"

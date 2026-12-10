@@ -165,7 +165,7 @@ export default function DirectorDashboardPage() {
             subtitle="Overall average grade progress across all sections"
             data={performanceChartData}
             type="line"
-            dataKeys={[{ key: 'avgScore', label: 'Average Score %', color: '#6366f1' }]}
+            dataKeys={[{ key: 'avgScore', label: 'Average Score %', color: 'var(--primary)' }]}
             isLoading={isLoading}
             className="lg:col-span-2"
           />
@@ -176,7 +176,7 @@ export default function DirectorDashboardPage() {
             subtitle="Current verification breakdown"
             data={attendanceChartData}
             type="pie"
-            dataKeys={[{ key: 'count', label: 'Students', color: '#10b981' }]}
+            dataKeys={[{ key: 'count', label: 'Students', color: 'var(--primary)' }]}
             isLoading={isLoading}
           />
         )}

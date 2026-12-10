@@ -10,6 +10,9 @@ import { useTranslations } from 'next-intl';
 
 type ChartType = 'bar' | 'line' | 'area' | 'pie';
 
+// Pie slices: the brand blue and gold chart tokens from globals.css.
+const PIE_COLORS = ['var(--chart-1)', 'var(--chart-2)', 'var(--chart-3)', 'var(--chart-4)', 'var(--chart-5)'];
+
 interface ChartDataKey { key: string; label: string; color: string; }
 
 interface ChartCardProps {
@@ -87,8 +90,8 @@ export function ChartCard({
 
     return text;
   };
-  const axisStyle = { fontSize: 11, fill: 'hsl(var(--muted-foreground))' };
-  const gridStyle = { strokeDasharray: '3 3', stroke: 'hsl(var(--border))' };
+  const axisStyle = { fontSize: 11, fill: 'var(--muted-foreground)' };
+  const gridStyle = { strokeDasharray: '3 3', stroke: 'var(--border)' };
 
   return (
     <motion.div
@@ -109,7 +112,7 @@ export function ChartCard({
             {type === 'pie' ? (
               <PieChart>
                 <Pie data={data} cx="50%" cy="50%" outerRadius={80} dataKey={dataKeys[0]?.key ?? 'value'}>
-                  {data.map((_, i) => <Cell key={i} fill={dataKeys[i]?.color ?? `hsl(${i * 45}, 70%, 60%)`} />)}
+                  {data.map((_, i) => <Cell key={i} fill={dataKeys[i]?.color ?? PIE_COLORS[i % PIE_COLORS.length]} />)}
                 </Pie>
                 <Tooltip content={<CustomTooltip />} />
                 <Legend />

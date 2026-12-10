@@ -61,7 +61,7 @@ export default function AcademicSectionsPage() {
   const [formCode, setFormCode] = useState('');
   const [formDescription, setFormDescription] = useState('');
   const [formActive, setFormActive] = useState(true);
-  const [formColor, setFormColor] = useState('#2563eb');
+  const [formColor, setFormColor] = useState('#048ED6');
   const [formIcon, setFormIcon] = useState('layers');
   const [formAcademicHeadId, setFormAcademicHeadId] = useState<string | number>('');
   const [formCapacity, setFormCapacity] = useState<number | string>(35);
@@ -130,7 +130,7 @@ export default function AcademicSectionsPage() {
     setFormCode('');
     setFormDescription('');
     setFormActive(true);
-    setFormColor('#2563eb');
+    setFormColor('#048ED6');
     setFormIcon('layers');
     setFormAcademicHeadId('');
     setFormCapacity(35);
@@ -147,7 +147,7 @@ export default function AcademicSectionsPage() {
     setFormCode(sec.code);
     setFormDescription(sec.description || '');
     setFormActive(sec.active);
-    setFormColor(sec.color || '#2563eb');
+    setFormColor(sec.color || '#048ED6');
     setFormIcon(sec.icon || 'layers');
     setFormAcademicHeadId(sec.academicHead?.id || '');
     setFormCapacity(sec.capacity || 35);
@@ -336,7 +336,7 @@ export default function AcademicSectionsPage() {
                     <div className="flex items-center justify-between">
                       <div 
                         className="p-2.5 rounded-xl text-white shadow-sm"
-                        style={{ backgroundColor: sec.color || '#4f46e5' }}
+                        style={{ backgroundColor: sec.color || '#048ED6' }}
                       >
                         {renderIcon(sec.icon)}
                       </div>
@@ -664,7 +664,7 @@ export default function AcademicSectionsPage() {
               <div className="flex items-start gap-4 mb-6 pb-4 border-b border-slate-100 dark:border-slate-800">
                 <div 
                   className="p-3.5 rounded-2xl text-white shadow-md shadow-indigo-500/10"
-                  style={{ backgroundColor: selectedSection.color || '#4f46e5' }}
+                  style={{ backgroundColor: selectedSection.color || '#048ED6' }}
                 >
                   {renderIcon(selectedSection.icon)}
                 </div>

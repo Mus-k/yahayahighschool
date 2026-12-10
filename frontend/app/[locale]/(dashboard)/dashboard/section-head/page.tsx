@@ -225,7 +225,7 @@ export default function SectionHeadDashboardPage() {
                     <div className="flex items-center justify-between mb-4">
                       <span
                         className="font-mono text-xs font-bold text-white px-2.5 py-1 rounded-md"
-                        style={{ backgroundColor: sec.color || '#6366f1' }}
+                        style={{ backgroundColor: sec.color || '#048ED6' }}
                       >
                         {sec.code}
                       </span>

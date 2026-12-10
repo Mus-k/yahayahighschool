@@ -137,7 +137,7 @@ export default function WorkerDashboardPage() {
             data={taskChartData}
             type="bar"
             dataKeys={[
-              { key: 'completed', label: 'Completed Tasks', color: '#10b981' },
+              { key: 'completed', label: 'Completed Tasks', color: 'var(--primary)' },
               { key: 'pending', label: 'Pending Tasks', color: '#f59e0b' }
             ]}
             isLoading={isLoading}

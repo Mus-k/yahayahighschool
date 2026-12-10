@@ -431,7 +431,7 @@ export default function CourseOfferingsPage() {
                     <div className="flex items-center justify-between">
                       <span 
                         className="px-2 py-0.5 rounded text-[9px] font-mono font-bold text-white shadow-xs"
-                        style={{ backgroundColor: off.academicSection?.color || '#4f46e5' }}
+                        style={{ backgroundColor: off.academicSection?.color || '#048ED6' }}
                       >
                         {off.academicSection?.code || 'GEN'}
                       </span>
@@ -722,7 +722,7 @@ export default function CourseOfferingsPage() {
               {/* Header */}
               <div className="pb-4 border-b border-slate-100 dark:border-slate-800">
                 <div className="flex items-center gap-2 mb-1.5">
-                  <span className="font-mono text-[9px] font-black text-white px-2 py-0.5 rounded" style={{ backgroundColor: selectedOffering.academicSection?.color || '#4f46e5' }}>
+                  <span className="font-mono text-[9px] font-black text-white px-2 py-0.5 rounded" style={{ backgroundColor: selectedOffering.academicSection?.color || '#048ED6' }}>
                     {selectedOffering.academicSection?.code}
                   </span>
                   <span className="font-mono text-[9px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200/50">

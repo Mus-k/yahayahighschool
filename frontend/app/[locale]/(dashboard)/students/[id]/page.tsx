@@ -682,7 +682,7 @@ export default function StudentSISProfilePage() {
                             <td className="p-3">
                               <span
                                 className="px-2 py-0.5 rounded text-[9px] font-bold text-white shadow-2xs"
-                                style={{ backgroundColor: co.academicSection?.color || '#4f46e5' }}
+                                style={{ backgroundColor: co.academicSection?.color || '#048ED6' }}
                               >
                                 {co.academicSection?.name || 'General'}
                               </span>

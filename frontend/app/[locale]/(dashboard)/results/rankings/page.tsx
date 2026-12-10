@@ -163,7 +163,7 @@ export default function AcademicAnalyticsPage() {
                 <XAxis dataKey="name" stroke="#94A3B8" fontSize={10} tickLine={false} />
                 <YAxis stroke="#94A3B8" fontSize={10} tickLine={false} />
                 <Tooltip />
-                <Bar dataKey="students" fill="#10B981" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="students" fill="#048ED6" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -180,7 +180,7 @@ export default function AcademicAnalyticsPage() {
                 <YAxis stroke="#94A3B8" fontSize={10} tickLine={false} />
                 <Tooltip />
                 <Legend iconType="circle" wrapperStyle={{ fontSize: 10 }} />
-                <Bar dataKey="Boarding" fill="#3B82F6" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="Boarding" fill="#0b2545" radius={[4, 4, 0, 0]} />
                 <Bar dataKey="DayScholar" fill="#F59E0B" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>

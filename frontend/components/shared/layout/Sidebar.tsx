@@ -894,7 +894,7 @@ function AcademicSectionsNav({
               const href = `/academic/sections/${sec.documentId}`;
               const active = isActive(href) || (typeof window !== 'undefined' && window.location.pathname.includes(`/academic/sections/${sec.documentId}`));
               const emoji = SECTION_TYPE_ICONS[sec.sectionType ?? 'general'] ?? '📚';
-              const dotColor = sec.color || '#6366f1';
+              const dotColor = sec.color || '#048ED6';
               return (
                 <Link
                   key={sec.documentId}
